@@ -9,7 +9,7 @@
 ב-Claude Code:
 
 ```
-/plugin marketplace add <שם-המשתמש-בגיטהאב>/amit-marketing
+/plugin marketplace add amitoa50/amit-marketing
 /plugin install amit-marketing@amit-marketing
 ```
 
