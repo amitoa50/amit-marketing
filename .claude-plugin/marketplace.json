@@ -1,0 +1,17 @@
+{
+  "name": "amit-marketing",
+  "owner": {
+    "name": "Amit"
+  },
+  "metadata": {
+    "description": "חבילת השיווק של עמית ל-Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "amit-marketing",
+      "description": "25 סקילים לשיווק ולעסק בעברית: פרופיל עסק, תמחור, מכירות, פרסום, רשתות, מיילים, וואטסאפ, קופי, המרות, SEO ותמלול עברית",
+      "source": "./"
+    }
+  ]
+}
